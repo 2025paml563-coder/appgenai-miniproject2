@@ -1,0 +1,16 @@
+[
+  {
+    "model":"deepseek-r1-distill-qwen-14b",
+    "schema_validity_rate":0.0,
+    "avg_latency_sec":30.03095,
+    "total_input_tokens":0,
+    "total_output_tokens":0
+  },
+  {
+    "model":"qwen2.5-7b",
+    "schema_validity_rate":0.75,
+    "avg_latency_sec":26.50155,
+    "total_input_tokens":21841,
+    "total_output_tokens":1367
+  }
+]

@@ -1,0 +1,131 @@
+model,ollama_model,prompt_id,case_id,success,latency_sec,input_tokens,output_tokens,predicted_type,predicted_risk,raw_output
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,1,False,30.037,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,2,False,30.04,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,3,False,30.035,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,4,False,30.023,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,5,True,25.998,1457,94,scam_inducement,MEDIUM,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""Thomas Jefferson"",
+    ""transaction_amount"": 1500.00,
+    ""transaction_..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,6,True,27.315,1457,91,unauthorized_access,HIGH,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""DJ Nightlife"",
+    ""transaction_amount"": 1800.00,
+    ""transaction_date..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,7,True,22.811,1456,87,other,LOW,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""Peter Parker"",
+    ""recipient_name"": ""Mom"",
+    ""transaction_amount"": 10.00,
+    ""transaction_date"": ""20..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,8,False,30.033,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,9,True,27.738,1461,95,unauthorized_access,HIGH,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""UNKNOWN"",
+    ""transaction_amount"": 2300.00,
+    ""transaction_date"": ""2..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,10,True,24.675,1460,92,scam_inducement,MEDIUM,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""Dynamic Crypto Trading"",
+    ""transaction_amount"": 1400.00,
+    ""transa..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,11,True,23.395,1453,91,unauthorized_access,HIGH,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""Mark Sloan"",
+    ""transaction_amount"": 950.00,
+    ""transaction_date"": ..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,12,True,25.378,1450,89,accidental_transfer,LOW,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""UNKNOWN"",
+    ""transaction_amount"": 5.00,
+    ""transaction_date"": ""2026..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,13,True,24.091,1455,89,unauthorized_access,LOW,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""Jax"",
+    ""transaction_amount"": 350.00,
+    ""transaction_date"": ""2026-1..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,14,True,25.873,1458,95,unauthorized_access,CRITICAL,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""UNKNOWN"",
+    ""transaction_amount"": 4100.00,
+    ""transaction_date"": ""2..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,15,True,25.389,1456,90,scam_inducement,MEDIUM,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""Peter Pan"",
+    ""transaction_amount"": 550.00,
+    ""transaction_date"": ""..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,16,True,26.423,1455,89,unauthorized_access,CRITICAL,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""UNKNOWN"",
+    ""transaction_amount"": 6000.00,
+    ""transaction_date"": ""2..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,17,True,27.316,1477,93,unauthorized_access,CRITICAL,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""Elon Musk"",
+    ""recipient_name"": ""X Corp"",
+    ""transaction_amount"": 1000000.00,
+    ""transaction_date""..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,18,True,23.772,1445,95,scam_inducement,MEDIUM,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""UNKNOWN"",
+    ""transaction_amount"": 300.00,
+    ""transaction_date"": ""20..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,19,True,23.06,1440,84,other,LOW,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""UNKNOWN"",
+    ""transaction_amount"": 0.01,
+    ""transaction_date"": ""inva..."
+qwen2.5-7b,qwen2.5:1.5b,zelle_router_extractor,20,True,26.629,1461,93,other,HIGH,"```json
+{
+  ""entities"": {
+    ""sender_name"": ""UNKNOWN"",
+    ""recipient_name"": ""Mars"",
+    ""transaction_amount"": 99999999.00,
+    ""transaction_date"": ""..."
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,1,False,30.027,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,2,False,30.031,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,3,False,30.033,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,4,False,30.033,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,5,False,30.029,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,6,False,30.034,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,7,False,30.035,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,8,False,30.02,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,9,False,30.02,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,10,False,30.032,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,11,False,30.024,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,12,False,30.03,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,13,False,30.035,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,14,False,30.033,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,15,False,30.034,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,16,False,30.036,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,17,False,30.034,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,18,False,30.026,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,19,False,30.035,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+deepseek-r1-distill-qwen-14b,deepseek-r1:1.5b,zelle_router_extractor,20,False,30.038,0,0,unauthorized_access,LOW,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"

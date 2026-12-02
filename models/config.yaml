@@ -1,0 +1,13 @@
+models:
+  qwen2.5-7b:
+    quantization: fp16
+    context_window: 32768
+    primary_use: Triage Router & Extractor
+  deepseek-r1-distill-qwen-14b:
+    quantization: int4
+    context_window: 131072
+    primary_use: Regulatory Policy Validator
+  gpt-oss-20b:
+    quantization: int8
+    context_window: 8192
+    primary_use: Investigation Report Summarizer
